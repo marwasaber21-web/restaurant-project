@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Golden Plate | Fine Dining Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="nav-logo">The Golden Plate</a>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html" class="active">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">Story</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="nav-actions">
+            <button class="icon-btn cart-toggle" aria-label="Open Cart"><i
+                    class="fa-solid fa-bag-shopping"></i></button>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Where <span>Flavor</span> Meets Elegance</h1>
+                <p>An exquisite culinary journey crafted with passion, precision, and the finest ingredients. Taste the
+                    artistry in every bite.</p>
+                <a href="menu.html" class="btn-primary">Explore the Menu</a>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-divider"></div>
+            <div class="section-header animate-on-scroll">
+                <h2>Curated Selections</h2>
+                <p>Each dish tells a story of tradition, innovation, and uncompromising quality.</p>
+            </div>
+            <div class="menu-grid" id="menuGrid"></div>
+        </section>
+    </main>
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-panel" id="cartPanel">
+        <div class="cart-header">
+            <h2><i class="fa-solid fa-bag-shopping"></i> Your Selection</h2>
+            <button class="icon-btn close-cart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer">
+            <div class="total"><span>Total:</span> <span id="cartTotal">$0.00</span></div>
+            <button class="checkout-btn" id="checkoutBtn">Proceed to Order</button>
+        </div>
+    </aside>
+
+    <footer>
+        <div class="socials">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+        <p>&copy; <span id="year"></span> The Golden Plate. Crafted for the discerning palate.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Reservations | The Golden Plate</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <a href="#" class="nav-logo">The Golden Plate</a>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">Story</a>
+            <a href="contact.html" class="active">Contact</a>
+        </div>
+        <div class="nav-actions">
+            <button class="icon-btn cart-toggle" aria-label="Cart"><i class="fa-solid fa-bag-shopping"></i></button>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content animate-on-scroll">
+                <h1>Begin Your <span>Experience</span></h1>
+                <p>Whether it's a special celebration or an intimate dinner, we're here to craft a moment you'll
+                    remember.</p>
+            </div>
+        </section>
+
+        <section class="section contact-section">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="info-card animate-on-scroll" style="transition-delay:0.1s">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h3>Visit Us</h3>
+                            <p>128 Culinary Avenue, Gourmet District<br>New York, NY 10012</p>
+                        </div>
+                    </div>
+                    <div class="info-card animate-on-scroll" style="transition-delay:0.2s">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <h3>Call Us</h3>
+                            <p>+1 (212) 555-0198<br>Mon–Sun: 11 AM – 11 PM</p>
+                        </div>
+                    </div>
+                    <div class="info-card animate-on-scroll" style="transition-delay:0.3s">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <h3>Email Us</h3>
+                            <p>reservations@goldenplate.com<br>hello@goldenplate.com</p>
+                        </div>
+                    </div>
+                    <div class="info-card animate-on-scroll" style="transition-delay:0.4s">
+                        <i class="fa-solid fa-clock"></i>
+                        <div>
+                            <h3>Opening Hours</h3>
+                            <p>Lunch: 11:30 AM – 3:00 PM<br>Dinner: 5:30 PM – 10:30 PM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form animate-on-scroll" id="reservationForm">
+                    <h2>Make a Reservation</h2>
+                    <div class="form-group"><input type="text" id="name" required placeholder=" "><label for="name">Full
+                            Name</label></div>
+                    <div class="form-row">
+                        <div class="form-group"><input type="email" id="email" required placeholder=" "><label
+                                for="email">Email Address</label></div>
+                        <div class="form-group"><input type="tel" id="phone" required placeholder=" "><label
+                                for="phone">Phone Number</label></div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group"><input type="date" id="date" required><label for="date"
+                                class="floating-label">Preferred Date</label></div>
+                        <div class="form-group">
+                            <select id="time" required>
+                                <option value="" disabled selected>Select Time</option>
+                                <option value="17:30">5:30 PM</option>
+                                <option value="18:00">6:00 PM</option>
+                                <option value="18:30">6:30 PM</option>
+                                <option value="19:00">7:00 PM</option>
+                                <option value="19:30">7:30 PM</option>
+                                <option value="20:00">8:00 PM</option>
+                            </select>
+                            <label for="time" class="floating-label">Time</label>
+                        </div>
+                        <div class="form-group">
+                            <select id="guests" required>
+                                <option value="" disabled selected>Guests</option>
+                                <option value="1">1 Person</option>
+                                <option value="2">2 People</option>
+                                <option value="3">3 People</option>
+                                <option value="4">4 People</option>
+                                <option value="5">5+ People</option>
+                            </select>
+                            <label for="guests" class="floating-label">Party Size</label>
+                        </div>
+                    </div>
+                    <div class="form-group"><textarea id="message" rows="4" placeholder=" "></textarea><label
+                            for="message">Special Requests / Dietary Notes</label></div>
+                    <button type="submit" class="btn-primary">Confirm Reservation</button>
+                    <div id="formSuccess" class="form-success">✨ Reservation request received. Our team will contact you
+                        shortly.</div>
+                </form>
+            </div>
+        </section>
+
+        <section class="map-section animate-on-scroll">
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.182946453526!2d-73.9856566846806!3d40.74844197932755!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b31174e3%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1698765432109!5m2!1sen!2sus"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-panel" id="cartPanel">
+        <div class="cart-header">
+            <h2><i class="fa-solid fa-bag-shopping"></i> Your Selection</h2><button class="icon-btn close-cart"><i
+                    class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p style="text-align:center;color:var(--text-muted);padding:2.5rem 1rem">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total"><span>Total:</span> <span id="cartTotal">$0.00</span></div><button class="checkout-btn"
+                id="checkoutBtn">Proceed to Order</button>
+        </div>
+    </aside>
+
+    <footer>
+        <div class="socials"><a href="#"><i class="fa-brands fa-instagram"></i></a><a href="#"><i
+                    class="fa-brands fa-facebook-f"></i></a><a href="#"><i class="fa-brands fa-whatsapp"></i></a></div>
+        <p>&copy; <span id="year"></span> The Golden Plate. Crafted for the discerning palate.</p>
+    </footer>
+
+    <script src="contact.js"></script>
+</body>
+
+</html>
