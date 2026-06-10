@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Management | Admin</title>
+    <link rel="stylesheet" href="admin-style.css">
+    <link rel="stylesheet" href="dashboard.css"> <!-- نستخدم نفس ستايل الداشبورد -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Sidebar (نفس الموجود في الداشبورد) -->
+    <aside class="sidebar" id="sidebar">
+        <div class="logo"><i class="fa-solid fa-utensils"></i> The Golden Plate</div>
+        <ul class="nav-menu">
+            <li class="nav-item"><a href="dashboard.html" class="nav-link"><i class="fa-solid fa-chart-line"></i>
+                    Dashboard</a></li>
+            <li class="nav-item"><a href="#" class="nav-link active"><i class="fa-solid fa-bowl-food"></i> Menu
+                    Management</a></li>
+            <li class="nav-item"><a href="#" class="nav-link"><i class="fa-solid fa-receipt"></i> Orders</a></li>
+        </ul>
+        <div class="logout-btn" onclick="window.location.href='index.html'">
+            <i class="fa-solid fa-right-from-bracket"></i> Back to Site
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <header class="top-header">
+            <div style="display:flex; align-items:center;">
+                <i class="fa-solid fa-bars mobile-toggle" id="toggleSidebar"></i>
+                <div class="page-title">
+                    <h2>Menu Management</h2>
+                    <span>Add, edit, or remove dishes from the menu.</span>
+                </div>
+            </div>
+            <button class="btn-add-new" onclick="openModal()">
+                <i class="fa-solid fa-plus"></i> Add New Dish
+            </button>
+        </header>
+
+        <!-- جدول إدارة المنيو -->
+        <div class="admin-table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Image</th>
+                        <th>Dish Name</th>
+                        <th>Category</th>
+                        <th>Price</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="menuTableBody">
+                    <!-- سيتم ملء الجدول تلقائياً بالجافاسكريبت -->
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <!-- مودال إضافة طبق جديد -->
+    <div class="modal-overlay" id="addDishModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Add New Dish</h3>
+                <button class="close-modal" onclick="closeModal()">&times;</button>
+            </div>
+            <form id="addDishForm" class="modal-form">
+                <div class="form-grid">
+                    <div class="input-group">
+                        <input type="text" id="dishName" required placeholder=" ">
+                        <label>Dish Name</label>
+                    </div>
+                    <div class="input-group">
+                        <select id="dishCategory">
+                            <option value="starters">Starters</option>
+                            <option value="mains">Mains</option>
+                            <option value="desserts">Desserts</option>
+                            <option value="drinks">Drinks</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <input type="number" id="dishPrice" step="0.01" required placeholder=" ">
+                        <label>Price ($)</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="url" id="dishImage" placeholder=" "
+                            value="https://placehold.co/600x400/111/D4AF37?text=New+Dish">
+                        <label>Image URL</label>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <textarea id="dishDesc" rows="3" placeholder=" "></textarea>
+                    <label>Description</label>
+                </div>
+                <button type="submit" class="btn-save">Save Dish</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+
+</html>

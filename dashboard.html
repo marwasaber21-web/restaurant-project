@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | The Golden Plate</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="logo">
+            <i class="fa-solid fa-utensils"></i> The Golden Plate
+        </div>
+        <ul class="nav-menu">
+            <li class="nav-item"><a href="#" class="nav-link active"><i class="fa-solid fa-chart-line"></i>
+                    Dashboard</a></li>
+            <li class="nav-item"><a href="menu.html" class="nav-link"><i class="fa-solid fa-bowl-food"></i> Menu
+                    Management</a></li>
+            <li class="nav-item"><a href="#" class="nav-link"><i class="fa-solid fa-receipt"></i> Orders</a></li>
+            <li class="nav-item"><a href="about.html" class="nav-link"><i class="fa-solid fa-users"></i> Customers</a>
+            </li>
+            <li class="nav-item"><a href="#" class="nav-link"><i class="fa-solid fa-gear"></i> Settings</a></li>
+        </ul>
+        <div class="logout-btn" onclick="window.location.href='index.html'">
+            <i class="fa-solid fa-right-from-bracket"></i> Back to Site
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <header class="top-header">
+            <div style="display:flex; align-items:center;">
+                <i class="fa-solid fa-bars mobile-toggle" id="toggleSidebar"></i>
+                <div class="page-title">
+                    <h2>Dashboard Overview</h2>
+                    <span id="currentDate">Loading date...</span>
+                </div>
+            </div>
+            <div class="user-profile">
+                <span style="color:var(--text-muted); font-size:0.9rem;">Admin User</span>
+                <div class="user-avatar">A</div>
+            </div>
+        </header>
+
+        <!-- Stats Cards -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fa-solid fa-dollar-sign"></i></div>
+                <div class="stat-value">$12,450</div>
+                <div class="stat-label">Total Revenue</div>
+                <div class="stat-change up"><i class="fa-solid fa-arrow-trend-up"></i> +12.5% vs last week</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+                <div class="stat-value">348</div>
+                <div class="stat-label">Total Orders</div>
+                <div class="stat-change up"><i class="fa-solid fa-arrow-trend-up"></i> +8.2% vs last week</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fa-solid fa-utensils"></i></div>
+                <div class="stat-value">1,240</div>
+                <div class="stat-label">Dishes Served</div>
+                <div class="stat-change up"><i class="fa-solid fa-arrow-trend-up"></i> +5.4% vs last week</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fa-solid fa-star"></i></div>
+                <div class="stat-value">4.9</div>
+                <div class="stat-label">Customer Rating</div>
+                <div class="stat-change down"><i class="fa-solid fa-arrow-trend-down"></i> -0.1% vs last week</div>
+            </div>
+        </div>
+
+        <!-- Chart Section -->
+        <div class="chart-section">
+            <div class="section-header">
+                <h3 class="section-title">Weekly Sales Overview</h3>
+                <select
+                    style="background:var(--surface); border:1px solid var(--border); color:var(--text); padding:0.3rem 0.8rem; border-radius:6px;">
+                    <option>This Week</option>
+                    <option>Last Week</option>
+                </select>
+            </div>
+            <div class="chart-container" id="salesChart">
+                <!-- Bars injected by JS -->
+            </div>
+        </div>
+
+        <!-- Recent Orders Table -->
+        <div class="table-section">
+            <div class="section-header">
+                <h3 class="section-title">Recent Orders</h3>
+                <a href="#" style="color:var(--gold); font-size:0.85rem;">View All</a>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Customer</th>
+                        <th>Items</th>
+                        <th>Total</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="ordersTableBody">
+                    <!-- Rows injected by JS -->
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="dashboard.js"></script>
+</body>
+
+</html>
